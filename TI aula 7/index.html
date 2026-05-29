@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MusicWave</title>
+
+  <style>
+    :root{
+      --cor-primaria: #8a2be2;
+      --cor-secundaria: #141414;
+      --cor-fundo: #0d0d0d;
+      --cor-texto: #ffffff;
+      --cor-botao: #a855f7;
+      --cor-botao-hover: #9333ea;
+    }
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #0d0d0d, #1f1f1f);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--cor-texto);
+    }
+
+    .container{
+      background-color: var(--cor-secundaria);
+      width: 850px;
+      padding: 40px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    .conteudo{
+      flex: 1;
+    }
+
+    .titulo{
+      font-size: 42px;
+      color: var(--cor-primaria);
+      margin-bottom: 20px;
+    }
+
+    .descricao{
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: #d1d1d1;
+    }
+
+    .botoes{
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn{
+      padding: 14px 24px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn-primario{
+      background-color: var(--cor-botao);
+      color: white;
+    }
+
+    .btn-secundario{
+      background-color: transparent;
+      border: 2px solid var(--cor-primaria);
+      color: white;
+    }
+
+    .btn:hover{
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+
+    .imagem img{
+      width: 300px;
+      border-radius: 20px;
+    }
+
+    @media(max-width: 768px){
+      .container{
+        flex-direction: column;
+        text-align: center;
+        width: 90%;
+      }
+
+      .botoes{
+        justify-content: center;
+      }
+
+      .imagem img{
+        width: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="conteudo">
+      <h1 class="titulo">Bad Boy Clound</h1>
+
+      <p class="descricao">
+        Descubra milhões de músicas, crie playlists incríveis e curta
+        seus artistas favoritos em um aplicativo moderno e rápido.
+        Ouça onde quiser e viva uma experiência musical única com a Bad Boy Clound.
+      </p>
+        <p class=descricao> A Bad Boy Clound é um APP de música e uma Gravadora para artistas focados no Hip hop e Cultura pop em geral, temos o foco de ajudar artistas iniciantes a prosperar na cena fechada do Brasil.</p>
+      <div class="botoes">
+        <button class="btn btn-primario">Ouvir Agora</button>
+        <button class="btn btn-secundario">Ver Planos</button>
+    
+      </div>
+    </div>
+
+    <div class="imagem">
+      <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1000&auto=format&fit=crop" alt="App de Música">
+    </div>
+
+  </div>
+
+</body>
+</html>
+</body>
+</html>
